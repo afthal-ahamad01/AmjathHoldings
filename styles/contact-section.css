@@ -1,0 +1,153 @@
+.contact-cta {
+    padding: 60px 0;
+  }
+  
+  .cta-container {
+    background: linear-gradient(135deg, #2d5016 0%, #4a7c59 100%);
+    border-radius: 20px;
+    padding: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cta-container::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+  }
+  
+  .cta-container::after {
+    content: "";
+    position: absolute;
+    bottom: -80px;
+    left: -80px;
+    width: 300px;
+    height: 300px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+  }
+  
+  .cta-content {
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .cta-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .cta-text {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+  }
+  
+  .cta-contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .cta-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .cta-icon {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .cta-contact-text {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-contact-text:hover {
+    opacity: 0.8;
+  }
+  
+  .cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .cta-button {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .cta-button::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+  }
+  
+  .cta-button:hover::after {
+    width: 300%;
+    height: 300%;
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .cta-container {
+      padding: 40px 20px;
+    }
+  
+    .cta-title {
+      font-size: 2rem;
+    }
+  
+    .cta-text {
+      font-size: 1rem;
+    }
+  
+    .cta-contact-info {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .cta-actions {
+      flex-direction: column;
+      gap: 15px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .cta-container {
+      padding: 30px 15px;
+    }
+  
+    .cta-title {
+      font-size: 1.8rem;
+    }
+  
+    .cta-text {
+      font-size: 0.9rem;
+    }
+  }
+  
